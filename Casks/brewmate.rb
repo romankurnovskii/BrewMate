@@ -5,7 +5,7 @@ cask "brewmate" do
   name "BrewMate"
   desc "Homebrew GUI apps manager"
   homepage "https://github.com/romankurnovskii/BrewMate"
-  sha256 '1e2cd7990c4d49094c1c14c717ff0360b1618c8074d52c6e17125708b171fb7b'
+  sha256 'dbb7afb536c8239424cbb663509a9342850eec9a93df465232d75a1f4ffac7f4'
 
   auto_updates true
 
